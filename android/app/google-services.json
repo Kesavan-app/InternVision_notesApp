@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891954506504",
+    "project_id": "ofline-notes-app",
+    "storage_bucket": "ofline-notes-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891954506504:android:cd2798aef7d53485a29abd",
+        "android_client_info": {
+          "package_name": "com.example.task_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5pxK4_nG30y04ShyHDflbDqoPizUGagA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

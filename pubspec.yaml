@@ -1,0 +1,32 @@
+name: task_2
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0                # state management (or use Riverpod if you prefer)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.11
+  cloud_firestore: ^4.9.0        # firestore
+  firebase_core: ^2.10.0
+  firebase_auth: ^4.5.0          # anonymous auth
+  connectivity_plus: ^4.0.0
+  uuid: ^3.0.6                   # generate ids
+  collection: ^1.17.0            # utility
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
